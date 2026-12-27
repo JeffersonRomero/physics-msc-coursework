@@ -1,12 +1,12 @@
-# Physics MSc coursework
+# Physics MSc Coursework
 
 **Jefferson Alexander Romero Márquez** · Atmospheric Physics and Climate, University of Valladolid.
 
-## Radiative transfer
+## Radiative Transfer
 
 | Assignment | Question | Tools |
 | --- | --- | --- |
-| [Spectral irradiance at three solar zenith angles](transferencia-radiativa/02-espectros/) | How do the global, direct and diffuse components compare between SSolarGOA and libRadtran at 30°, 60° and 80°? | Python, NumPy, pandas and Matplotlib |
+| 2. [Spectral irradiance at three solar zenith angles](radiative-transfer/02-spectral-irradiance/) | How do the global, direct and diffuse components compare between SSolarGOA and libRadtran at 30°, 60° and 80°? | Python, NumPy, pandas and Matplotlib |
 
 Each assignment links to the original submission and lists the data needed to reproduce its figures.
 
