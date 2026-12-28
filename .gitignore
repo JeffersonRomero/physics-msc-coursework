@@ -1,2 +1,4 @@
 .ipynb_checkpoints/
 __pycache__/
+results/
+aerosol-characterization/forward-and-inverse-modelling/output/

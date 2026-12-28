@@ -1,9 +1,15 @@
-name: practicas-fisica
+name: physics-msc-coursework
 channels:
   - conda-forge
 dependencies:
   - python=3.12
   - numpy=2
   - pandas=2.3
-  - matplotlib=3.11
+  - matplotlib>=3.9
+  - scipy
+  - statsmodels
+  - astropy
+  - openpyxl
   - ipykernel
+  - nbclient
+  - nbformat
