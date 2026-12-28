@@ -36,4 +36,4 @@ The notebook projects SSolarGOA direct irradiance onto a horizontal plane by mul
 
 ## Original work
 
-The revised notebook groups repeated file reads and names the libRadtran columns. It retains the three irradiance components, all three angles and the separate global comparisons at 30° and 80°. The 550 nm table provides a numerical reference point. [Original assignment notebook](https://github.com/JeffersonRomero/Radiative_Transfer/blob/ba75378413cb99483bd009bc02fee8d24664e795/Pr%C3%A1ctica_2.ipynb)
+The revised notebook groups repeated file reads and names the libRadtran columns. It retains the three irradiance components, all three angles and the separate global comparisons at 30° and 80°. The 550 nm table provides a numerical reference point. Original assignment notebook (`Práctica_2.ipynb`)

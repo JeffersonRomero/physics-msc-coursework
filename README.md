@@ -2,7 +2,7 @@
 
 **Jefferson Alexander Romero Márquez** · Atmospheric Physics and Climate, University of Valladolid.
 
-Browse the coursework by subject. Each assignment links to the original submission and identifies the data and methods used.
+Browse the coursework by subject. Each assignment links to the notebooks and data available in this repository and identifies the methods used. Some READMEs also record filenames from the original submissions.
 
 | Course | Assignments |
 | --- | --- |
@@ -26,4 +26,6 @@ conda activate physics-msc-coursework
 
 Open a notebook in VS Code, select the **physics-msc-coursework** Python environment as the kernel and choose **Run All**. Each notebook reads paths relative to its own folder. The aerosol assignment includes a saved-output comparison and a separate solver notebook requiring the GRASP course build.
 
-My [master’s thesis on aerosols in the European Arctic](https://github.com/JeffersonRomero/Master_Thesis) is maintained separately.
+## Related work
+
+[Master’s thesis on aerosols in the European Arctic](https://github.com/JeffersonRomero/physics-msc-thesis) · [Personal website](https://jeffersonromero.github.io/#trabajos)

@@ -4,9 +4,9 @@ Explore redshift, mass and effective radius, then compare surface-brightness pro
 
 ## Notebooks
 
-- [Student analysis](galaxy-profiles.ipynb) · [Original submission](https://github.com/JeffersonRomero/BigData_in_Physics/blob/9a5207bc8ddff1bd0c1b4a5a7c86c6eb8f667632/ThirdExercise_JeffersonRomero.ipynb)
+- [Student analysis](galaxy-profiles.ipynb)
 
-- [Course comparison with an AI-generated solution](comparison-exercise.ipynb) · [Original submission](https://github.com/JeffersonRomero/BigData_in_Physics/blob/9a5207bc8ddff1bd0c1b4a5a7c86c6eb8f667632/ThirdExercise_CHATPGT.ipynb)
+- [Course comparison with an AI-generated solution](comparison-exercise.ipynb)
 
 ## Method and interpretation
 
@@ -20,6 +20,6 @@ The [data directory](data/) contains the original files used here.
 
 Open the notebook from this folder in VS Code, choose the kernel described in the [collection setup](../../README.md#run-the-notebooks) and run the cells in order.
 
-## Related course material
+## References to original course files
 
-- [Exploratory notebook](https://github.com/JeffersonRomero/BigData_in_Physics/blob/9a5207bc8ddff1bd0c1b4a5a7c86c6eb8f667632/Untitled.ipynb)
+- Exploratory notebook (`Untitled.ipynb`)

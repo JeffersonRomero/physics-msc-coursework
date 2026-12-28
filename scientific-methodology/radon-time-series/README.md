@@ -4,7 +4,7 @@ Plot the Jucuarán and San Jorge measurements by elapsed day, individually and o
 
 ## Notebook
 
-- [Two-site comparison](radon-series.ipynb) · [Original submission](https://github.com/JeffersonRomero/Scientific_Methodology/blob/9d489ad86d4d5560e5ed4bdda9a4a3a83e1bf1c5/Untitled1.ipynb)
+- [Two-site comparison](radon-series.ipynb)
 
 ## Method and interpretation
 

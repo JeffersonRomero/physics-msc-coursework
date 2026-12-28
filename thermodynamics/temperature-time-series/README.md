@@ -4,7 +4,7 @@ Aggregate temperature measurements, decompose the seasonal cycle and evaluate a 
 
 ## Notebook
 
-- [Temperature series and forecast](temperature-series.ipynb) · [Original submission](https://github.com/JeffersonRomero/Thermodynamics/blob/fee72a9652cdaa3d884d533657690c859489a031/SeriesTemporales.ipynb)
+- [Temperature series and forecast](temperature-series.ipynb)
 
 ## Method and interpretation
 

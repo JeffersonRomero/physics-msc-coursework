@@ -4,9 +4,9 @@ Estimate polynomial coefficients from measurements using a design matrix and nor
 
 ## Notebooks
 
-- [Fit the supplied data](polynomial-fit.ipynb) · [Original submission](https://github.com/JeffersonRomero/Computation_in_Physics/blob/ba34b01d68a30c45e0788c8606deda06ad0a0df6/Data_Fitting_Solution.ipynb)
+- [Fit the supplied data](polynomial-fit.ipynb)
 
-- [Generate and fit a noisy polynomial](synthetic-polynomial.ipynb) · [Original submission](https://github.com/JeffersonRomero/Computation_in_Physics/blob/ba34b01d68a30c45e0788c8606deda06ad0a0df6/Data_Fitting_Solution2.ipynb)
+- [Generate and fit a noisy polynomial](synthetic-polynomial.ipynb)
 
 ## Method and interpretation
 
@@ -20,8 +20,8 @@ The [data directory](data/) contains the original files used here.
 
 Open the notebook from this folder in VS Code, choose the kernel described in the [collection setup](../../README.md#run-the-notebooks) and run the cells in order.
 
-## Related course material
+## References to original course files
 
-- [Original random data generator](https://github.com/JeffersonRomero/Computation_in_Physics/blob/ba34b01d68a30c45e0788c8606deda06ad0a0df6/Random_data_poly.py)
+- Original random data generator (`Random_data_poly.py`)
 
-- [Submitted synthetic sample](https://github.com/JeffersonRomero/Computation_in_Physics/blob/ba34b01d68a30c45e0788c8606deda06ad0a0df6/Polynomial_Data2.dat)
+- Submitted synthetic sample (`Polynomial_Data2.dat`)

@@ -4,7 +4,7 @@ Estimate the equivalent bandwidth and central wavelength of three spectral chann
 
 ## Notebook
 
-- [Channel response and split-window calculation](infrared-channels.ipynb) · [Original submission](https://github.com/JeffersonRomero/Remote_Sensing/blob/551d96d9e0c91d796f29b9ef9d423d1e7ee25bdc/Tarea_AlexRomero.ipynb)
+- [Channel response and split-window calculation](infrared-channels.ipynb)
 
 ## Method and interpretation
 

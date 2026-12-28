@@ -4,11 +4,11 @@ Estimate two weights and two temperatures from intensity versus frequency. Compa
 
 ## Notebooks
 
-- [Student implementation](nelder-mead.ipynb) · [Original submission](https://github.com/JeffersonRomero/Computation_in_Physics/blob/ba34b01d68a30c45e0788c8606deda06ad0a0df6/Amoeba_No_Noise.ipynb)
+- [Student implementation](nelder-mead.ipynb)
 
-- [SciPy with noise-free data](scipy-noise-free.ipynb) · [Original submission](https://github.com/JeffersonRomero/Computation_in_Physics/blob/ba34b01d68a30c45e0788c8606deda06ad0a0df6/Amoeba_No_Noise_scipy.ipynb)
+- [SciPy with noise-free data](scipy-noise-free.ipynb)
 
-- [SciPy with noisy data](scipy-noisy.ipynb) · [Original submission](https://github.com/JeffersonRomero/Computation_in_Physics/blob/ba34b01d68a30c45e0788c8606deda06ad0a0df6/Amoeba_scipy.ipynb)
+- [SciPy with noisy data](scipy-noisy.ipynb)
 
 ## Method and interpretation
 

@@ -4,7 +4,7 @@ Build square matrices from random values and operate on selected rows and column
 
 ## Notebook
 
-- [Interactive functions and worked examples](matrix-operations.ipynb) · [Original submission](https://github.com/JeffersonRomero/BigData_in_Physics/blob/9a5207bc8ddff1bd0c1b4a5a7c86c6eb8f667632/FirstExcercise_JeffersonRomero.ipynb)
+- [Interactive functions and worked examples](matrix-operations.ipynb)
 
 ## Method and interpretation
 
@@ -14,6 +14,6 @@ The functions retain keyboard input. The final cell supplies example answers and
 
 Open the notebook from this folder in VS Code, choose the kernel described in the [collection setup](../../README.md#run-the-notebooks) and run the cells in order.
 
-## Related course material
+## References to original course files
 
-- [Original workbook](https://github.com/JeffersonRomero/BigData_in_Physics/blob/9a5207bc8ddff1bd0c1b4a5a7c86c6eb8f667632/Workbook_JeffersonRomero.ipynb)
+- Original workbook (`Workbook_JeffersonRomero.ipynb`)

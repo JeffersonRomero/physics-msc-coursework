@@ -4,7 +4,7 @@ Calculate the zenith angle from day of year, latitude, longitude and UTC. The ex
 
 ## Notebook
 
-- [Solar geometry](solar-zenith.ipynb) · [Original submission](https://github.com/JeffersonRomero/Radiative_Transfer/blob/ba75378413cb99483bd009bc02fee8d24664e795/SZA_AlexRomero.ipynb)
+- [Solar geometry](solar-zenith.ipynb)
 
 ## Method and interpretation
 
@@ -14,6 +14,6 @@ Run the numerical example or call SZA() to enter your own coordinates. The origi
 
 Open the notebook from this folder in VS Code, choose the kernel described in the [collection setup](../../README.md#run-the-notebooks) and run the cells in order.
 
-## Related course material
+## References to original course files
 
-- [Course reference image and notebook](https://github.com/JeffersonRomero/Radiative_Transfer/blob/ba75378413cb99483bd009bc02fee8d24664e795/SZA_AlexRomero-Copy1.ipynb)
+- Course reference image and notebook (`SZA_AlexRomero-Copy1.ipynb`)

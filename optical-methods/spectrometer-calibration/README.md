@@ -4,7 +4,7 @@ Use a certified lamp to derive the calibration curve, then estimate the spectrum
 
 ## Notebook
 
-- [Lamp spectra and calibration](lamp-calibration.ipynb) · [Original submission](https://github.com/JeffersonRomero/Optical_Methods/blob/f01211a45173af2131802c23019f2ba480fbb629/Problema2_AlexRomero.ipynb)
+- [Lamp spectra and calibration](lamp-calibration.ipynb)
 
 ## Method and interpretation
 

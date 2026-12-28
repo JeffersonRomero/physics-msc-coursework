@@ -4,7 +4,7 @@ Compare hourly global, direct and diffuse irradiance from SSolarGOA and libRadtr
 
 ## Notebook
 
-- [Hourly component comparison](daily-irradiance.ipynb) · [Original submission](https://github.com/JeffersonRomero/Radiative_Transfer/blob/ba75378413cb99483bd009bc02fee8d24664e795/Pr%C3%A1ctica_1.ipynb)
+- [Hourly component comparison](daily-irradiance.ipynb)
 
 ## Method and interpretation
 
